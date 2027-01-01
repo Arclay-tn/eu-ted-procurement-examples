@@ -4,7 +4,8 @@
 
 Public examples for using Arclay's
 [EU TED Tenders & Procurement Leads](https://apify.com/arclay-tn/eu-ted-procurement-intelligence)
-and related public-data Actors on Apify.
+and related public-data Actors on Apify. [Arclay](https://arclay.tn) is the
+software company in Ksar Hellal, Tunisia, that publishes and maintains them.
 
 This repository contains usage examples only. It does not include the private
 Actor implementation.
